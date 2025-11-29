@@ -1,0 +1,4 @@
+{
+  "name": "Geometric Deformation Demo",
+  "description": "A Three.js demonstration showing non-linear geometric deformation on a PlaneGeometry using custom vertex shaders and dynamic textures."
+}
